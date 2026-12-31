@@ -60,30 +60,41 @@ My portfolio highlights real-world business problems, including a **Telecom Cust
 
 ---
 
-# 🛠 Tech Stack
+# 🛠 Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,r,azure,aws,vscode,git,github" />
+### 📊 BI & Visualization
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
-## 💻 Programming & Querying
-- SQL (MySQL, Google BigQuery)
-- Python (Pandas, NumPy, Matplotlib)
-- R
+### 💻 Programming & SQL
+<p>
+  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+</p>
 
-## 📈 BI & Visualization
-- Power BI (DAX, Power Query, Data Modeling)
-- Tableau
-- Microsoft Excel (Pivot Tables, XLOOKUP, Conditional Formatting, Dashboards)
+### ☁️ Cloud & Data Platforms
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
 
-## ☁️ Cloud & Data Platforms
-- Microsoft Azure
-- AWS
-- Databricks
-
-## 🔍 Core Analytics & Tools
-- Data Cleaning • Exploratory Data Analysis (EDA) • KPI Reporting • Cohort Analysis
-- MySQL Workbench • VS Code • Jupyter Notebook • Git • GitHub
+### 🧰 Tools & Version Control
+<p>
+  <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ---
 
